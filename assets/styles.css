@@ -1,0 +1,131 @@
+body {
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bloc fixe en haut */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Titre principal */
+.main-title {
+    text-align: center;
+    font-size: 2.2em;
+    color: white;
+    background: #2c3e50;
+    padding: 20px;
+    margin: 0;
+    border-bottom: 3px solid #1abc9c;
+}
+
+/* Logo */
+.logo {
+    height: 40px;
+    margin-right: 20px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #34495e;
+    padding: 12px;
+    gap: 15px;
+}
+
+.nav-link {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #1abc9c;
+    transform: scale(1.1);
+}
+
+/* Bouton mode sombre */
+.theme-btn {
+    background: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-left: auto;
+}
+.theme-btn:hover {
+    background: #16a085;
+}
+
+/* Container */
+.page-container {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Titres */
+.title {
+    text-align: center;
+    font-size: 1.8em;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Dropdown */
+.dropdown {
+    width: 50%;
+    margin: 10px auto 20px auto;
+}
+
+/* Carte indicateur */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 40%;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 1.2em;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Bouton téléchargement */
+.download-btn {
+    display: block;
+    margin: 20px auto;
+    background: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+.download-btn:hover {
+    background: #1f6391;
+}
+
+/* Graph */
+.graph {
+    margin-top: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+    font-size: 0.9em;
+}
